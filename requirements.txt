@@ -1,0 +1,10 @@
+
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- TensorFlow
+- NLTK
+- Matplotlib
+- Seaborn
